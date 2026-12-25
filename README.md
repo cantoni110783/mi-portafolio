@@ -1,16 +1,32 @@
-# React + Vite
+# Portafolio Web Interactivo — Juan Camilo Cantoñi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio personal desarrollado para presentar mis proyectos, habilidades técnicas y trayectoria como **Desarrollador Frontend Junior / Trainee**.
 
-Currently, two official plugins are available:
+🔗 **Demo en vivo:** [https://juancantoni.zyradigital.tech/](https://juancantoni.zyradigital.tech/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Características principales
+- **Modo Claro / Oscuro (Dark Mode):** Cambio de tema dinámico para una mejor experiencia de lectura.
+- **Galería de proyectos con filtros:** Filtrado dinámico por tecnología y modales interactivos para explorar los detalles de cada desarrollo.
+- **Sección de habilidades interactiva:** Tarjetas giratorias (*flip cards*) que revelan el nivel de dominio en cada tecnología al hacer clic.
+- **Descarga directa de CV:** Botón integrado para descargar mi hoja de vida en formato PDF.
+- **Diseño responsivo:** Adaptado para dispositivos móviles, tablets y escritorio.
 
-## React Compiler
+## Tecnologías utilizadas
+- **React**
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
+- **Vite**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cómo ejecutarlo localmente
+1. Clona este repositorio:
+   ```bash
+   git clone [https://github.com/cantoni110783/mi-portafolio.git](https://github.com/cantoni110783/mi-portafolio.git)
+2. Entra a la carpeta del proyecto:
+   cd mi-portafolio
+3. Instala las dependencias:
+   npm install
+4. Inicia el servidor de desarrollo:
+   npm run dev
+Contacto
+• LinkedIn: Juan Camilo Cantoñi
+• Correo: juancamilocantoni@gmail.com
